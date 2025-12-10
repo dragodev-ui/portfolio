@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta-name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 - Page Not Found</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      background: linear-gradient(135deg, #0a0a0a, #1a0004, #300006);
+      color: #ffffff;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 9rem;
+      font-weight: 800;
+      letter-spacing: -5px;
+      background: linear-gradient(90deg, #ff002b, #ff003b, #ff1a47);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 20px rgba(255, 0, 50, 0.5);
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 15px #ff003b; }
+      to { text-shadow: 0 0 35px #ff1a47; }
+    }
+
+    p {
+      font-size: 1.3rem;
+      margin-top: -10px;
+      margin-bottom: 30px;
+      opacity: 0.85;
+    }
+
+    a {
+      text-decoration: none;
+      color: #fff;
+      padding: 12px 35px;
+      border-radius: 40px;
+      font-weight: 600;
+      background: linear-gradient(90deg, #ff002b, #ff2740);
+      transition: 0.25s ease;
+      box-shadow: 0 0 12px rgba(255, 0, 55, 0.4);
+    }
+
+    a:hover {
+      transform: scale(1.07);
+      background: linear-gradient(90deg, #ff4254, #ff1d3c);
+      box-shadow: 0 0 18px rgba(255, 0, 55, 0.7);
+    }
+
+    .fade {
+      animation: fadeIn 1.1s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+  </style>
+</head>
+<body>
+  <div class="fade">
+    <h1>404</h1>
+    <p>The page you are looking for could not be found.</p>
+    <a href="/index.html">Return Home</a>
+  </div>
+</body>
+</html>

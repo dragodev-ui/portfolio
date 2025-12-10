@@ -1,0 +1,117 @@
+.skills-section {
+  padding: 70px 20px;
+  background: linear-gradient(135deg, #1a0f0f 0%, #b30b2d 90%);
+  text-align: center;
+  color: white;
+}
+
+.section-title {
+  font-size: 38px;
+  font-weight: 800;
+  margin-bottom: 40px;
+}
+
+.section-title span {
+  color: #ff2753;
+}
+
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  padding: 20px;
+}
+
+.skill-card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(5px);
+  transition: 0.3s ease;
+}
+
+.skill-card:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-6px);
+}
+
+.skill-card h3 {
+  font-size: 20px;
+  color: #ff2448;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+nav {
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: crimson;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  color: white;
+}
+
+.logo span {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.link a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.link a:hover {
+  color: black;
+}
+
+.hamburg,
+.cancel {
+  display: none;
+  font-size: 1.8rem;
+  color: white;
+  cursor: pointer;
+}
+
+.dropdown {
+  position: absolute;
+  top: 60px;
+  width: 100%;
+  background: #111;
+  transform: translateY(-500px);
+  transition: 0.4s ease;
+  z-index: 999;
+}
+
+.dropdown .links {
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+.dropdown .links a {
+  margin: 10px 0;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .links {
+    display: none;
+  }
+
+  .hamburg {
+    display: block;
+  }
+}

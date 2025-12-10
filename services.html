@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Services</title>
+
+    <link rel="stylesheet" href="/services.css">
+</head>
+
+<body>
+    <nav>
+  <div class="nav-container">
+    <div class="logo" data-aos="zoom-in" data-aos-duration="1000">
+      <span>DRAGO</span>
+    </div>
+
+    <div class="links">
+      <div class="link"><a href="/index.html">Home</a></div>
+      <div class="link"><a href="/about.html">About</a></div>
+      <div class="link"><a href="/services.html">Services</a></div>
+      <div class="link"><a href="/skill.html">Skills</a></div>
+      <div class="link contact-btn"><a href="/contact.html">Contact</a></div>
+    </div>
+
+    <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+  </div>
+
+  <div class="dropdown" id="dropdown">
+    <div class="links">
+      <a href="/index.html">Home</a>
+      <a href="/about.html">About</a>
+      <a href="/skill.html">Skills</a>
+      <a href="/services.html">Services</a>
+      <a href="/blogs.html">Blogs</a>
+      <a href="/contact.html">Contact</a>
+      <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+    </div>
+  </div>
+</nav>
+
+<script>
+  let dropdown = document.getElementById("dropdown");
+
+  function hamburg() {
+    dropdown.style.transform = "translateY(0)";
+  }
+
+  function cancel() {
+    dropdown.style.transform = "translateY(-500px)";
+  }
+</script>
+
+<section class="services-section">
+    <h2 class="services-title">My <span>Services</span></h2>
+    <p class="services-subtitle">I provide high-quality professional services with full dedication.</p>
+
+    <div class="services-container">
+
+        <div class="service-card">
+            <i class="fa-solid fa-code"></i>
+            <h3>Web Development</h3>
+            <p>I create full responsive, secure and fast websites using modern technologies.</p>
+        </div>
+
+        <div class="service-card">
+            <i class="fa-solid fa-database"></i>
+            <h3>Data Cleaning & Formatting</h3>
+            <p>Cleaning, formatting and organizing data for Amazon, Daraz and any platform.</p>
+        </div>
+
+        <div class="service-card">
+            <i class="fa-solid fa-chart-line"></i>
+            <h3>Data Analytics</h3>
+            <p>Data analysis, insights, visualization and reporting with professional accuracy.</p>
+        </div>
+
+        <div class="service-card">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>Ethical Hacking (Basic)</h3>
+            <p>Basic security testing, vulnerability detection and system protection guidance.</p>
+        </div>
+
+        <div class="service-card">
+            <i class="fa-solid fa-mobile-screen-button"></i>
+            <h3>App Development</h3>
+            <p>Creating modern and optimized apps using Flutter & clean UI components.</p>
+        </div>
+
+        <div class="service-card">
+            <i class="fa-solid fa-robot"></i>
+            <h3>AI Bots & Automation</h3>
+            <p>Discord bots, automation tools, custom scripts & AI-powered solutions.</p>
+        </div>
+
+    </div>
+</section>
+
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({ offset: 0 });
+  </script>
+  <script>
+    function hamburg() {
+      document.querySelector(".dropdown").style.transform = "translateY(0)";
+    }
+    function cancel() {
+      document.querySelector(".dropdown").style.transform = "translateY(-500px)";
+    }
+  </script> 
+
+</body>
+</html>

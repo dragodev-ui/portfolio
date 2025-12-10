@@ -1,0 +1,243 @@
+ span {
+  font-size: 1.8rem;
+  font-weight: bold;
+  background: linear-gradient(to right, crimson, orangered); /* Replace with your desired gradient colors */
+  -webkit-background-clip: text; /* For Safari compatibility */
+  -webkit-text-fill-color: transparent; /* Make the text transparent to show the gradient */
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #010, crimson);
+  color: #fff;
+}
+
+nav {
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: crimson;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.logo span {
+  font-size: 1.8rem;
+  font-weight: bold;
+  background: linear-gradient(to right, white, white); /* Example gradient */
+  -webkit-background-clip: text; /* For Safari compatibility */
+  -webkit-text-fill-color: transparent; /* Make the text transparent to show the gradient */
+}
+
+.links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.link a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.link a:hover {
+  color: crimson;
+}
+
+.hamburg,
+.cancel {
+  display: none;
+  font-size: 1.5rem;
+  color: white;
+  cursor: pointer;
+}
+
+.dropdown {
+  position: absolute;
+  top: 60px;
+  width: 100%;
+  background: #111;
+  transform: translateY(-500px);
+  transition: 0.4s ease;
+  z-index: 999;
+}
+
+.dropdown .links {
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+section {
+  padding: 4rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2rem;
+}
+
+.image img {
+  width: 300px;
+  border-radius: 20px;
+  border: 3px solid crimson;
+}
+
+.content {
+  max-width: 600px;
+}
+
+.content h1 span {
+  color: crimson;
+}
+
+.typewriter span {
+  font-weight: bold;
+  color: crimson;
+}
+
+.social-links a {
+  color: white;
+  margin-right: 10px;
+  font-size: 1.4rem;
+}
+
+.social-links a:hover {
+  color: crimson;
+}
+
+.btn button {
+  padding: 0.8rem 1.5rem;
+  background-color: crimson;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  border-radius: 8px;
+  margin-top: 1rem;
+  cursor: pointer;
+}
+
+.btn button:hover {
+  background-color: #e63946;
+}
+
+@media (max-width: 768px) {
+  .links {
+    display: none;
+  }
+
+  .hamburg {
+    display: block;
+  }
+
+  .main-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .image img {
+    width: 200px;
+  }
+}
+
+/* Welcome Banner */
+.welcome-banner {
+  position: fixed;
+  top: -60px; /* Start hidden */
+  left: 50%;
+  transform: translateX(-50%);
+  background: black;
+  color: darkorange;
+  padding: 15px 25px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  z-index: 9999;
+  transition: top 0.5s ease;
+}
+
+.welcome-banner.show {
+  top: 20px; /* Visible position */
+}
+.experience-heading {
+    font-size: 36px;
+    font-weight: 800;
+    background: linear-gradient(90deg, #ff2448, #ff6b81);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.experience-word {
+    display: inline-block;
+    font-size: 32px;              /* bada aur prominent */
+    font-weight: 800;             /* bold */
+    color: #ff2448;               /* portfolio red theme */
+    text-transform: uppercase;    /* capital letters */
+    letter-spacing: 2px;          /* thodi spacing */
+    text-shadow: 0 0 8px #ff2448aa, 0 0 15px #ff6b81aa; /* glow effect */
+    transition: transform 0.3s ease;
+}
+
+/* Hover effect */
+.experience-word:hover {
+    transform: scale(1.1);
+    cursor: default;
+}
+.experience-section {
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #120b0b 0%, #b30b2d 90%);
+    color: white;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.experience-heading {
+    font-size: 42px;
+    font-weight: 900;
+    text-align: center;
+    color: #ff2448;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.experience-heading::after {
+    content: '';
+    display: block;
+    width: 120px;
+    height: 4px;
+    background: #ff2448;
+    margin: 10px auto 0;
+    border-radius: 2px;
+    box-shadow: 0 0 10px #ff2448aa;
+}
+.experience-cards {
+    display: flex;           /* Flex container */
+    flex-wrap: wrap;         /* Next line if screen small */
+    justify-content: flex-start; /* Align left, ya center */
+    gap: 20px;               /* Gap between cards */
+}
+
+.experience-card {
+    flex: 0 0 300px;         /* Fixed width 300px per card */
+    max-width: 300px;
+    box-sizing: border-box;
+}

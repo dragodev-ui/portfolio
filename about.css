@@ -1,0 +1,237 @@
+/* About Page CSS */
+
+body {
+font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+margin: 0;
+padding: 0;
+background: #120b0b;
+color: #fff;
+}
+
+.navbar {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 1rem 2rem;
+background: crimson;
+position: sticky;
+top: 0;
+z-index: 100;
+backdrop-filter: blur(8px);
+}
+
+.navbar .logo {
+font-size: 24px;
+font-weight: 700;
+color: white;
+}
+
+.navbar .logo span {
+color: #fff;
+}
+
+.nav-links {
+list-style: none;
+display: flex;
+gap: 25px;
+}
+
+.nav-links li a {
+text-decoration: none;
+color: #fff;
+font-weight: 500;
+transition: 0.3s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+color: #ff2448;
+}
+
+.about-section {
+padding: 90px 20px;
+background: linear-gradient(135deg, #120b0b 0%, #b30b2d 90%);
+color: white;
+}
+
+.about-container {
+display: flex;
+justify-content: center;
+align-items: flex-start;
+gap: 50px;
+flex-wrap: wrap;
+max-width: 1200px;
+margin: 0 auto;
+}
+
+.about-img img {
+width: 270px;
+height: 270px;
+border-radius: 50%;
+object-fit: cover;
+border: 4px solid #ff2448;
+box-shadow: 0 0 20px #ff2448aa;
+}
+
+.about-text {
+max-width: 600px;
+}
+
+.about-text h2 {
+font-size: 38px;
+font-weight: 800;
+}
+
+.about-text h2 span {
+color: #ff2753;
+}
+
+.about-text p {
+margin-top: 15px;
+font-size: 16px;
+color: #ffffffd0;
+line-height: 1.6;
+}
+
+/* Highlights */
+.about-highlights {
+margin-top: 30px;
+display: flex;
+gap: 20px;
+flex-wrap: wrap;
+}
+
+.highlight-box {
+background: rgba(255, 255, 255, 0.08);
+padding: 20px 25px;
+border-radius: 12px;
+border: 1px solid rgba(255, 255, 255, 0.15);
+text-align: center;
+backdrop-filter: blur(5px);
+transition: 0.3s;
+min-width: 120px;
+}
+
+.highlight-box h3 {
+font-size: 28px;
+color: #ff2448;
+}
+
+.highlight-box p {
+margin-top: 4px;
+font-size: 14px;
+}
+
+/* Hover */
+.highlight-box:hover {
+transform: translateY(-5px);
+background: rgba(255, 255, 255, 0.18);
+}
+
+/* Skills */
+.about-skills {
+margin-top: 30px;
+}
+
+.about-skills h3 {
+font-size: 24px;
+margin-bottom: 10px;
+color: #ff2448;
+}
+
+.about-skills ul {
+list-style: none;
+display: flex;
+gap: 15px;
+flex-wrap: wrap;
+}
+
+.about-skills ul li {
+background: rgba(255, 255, 255, 0.08);
+padding: 8px 15px;
+border-radius: 8px;
+border: 1px solid rgba(255, 255, 255, 0.15);
+backdrop-filter: blur(4px);
+transition: 0.3s;
+}
+
+.about-skills ul li:hover {
+background: rgba(255, 36, 72, 0.15);
+color: #ff2448;
+transform: translateY(-3px);
+}
+/* Responsive Fixes for Mobile */
+@media screen and (max-width: 768px) {
+.about-container {
+flex-direction: column;
+align-items: center;
+gap: 30px;
+padding: 20px;
+}
+
+.about-img img {
+    width: 200px;
+    height: 200px;
+}
+
+.about-text {
+    max-width: 100%;
+    text-align: center;
+}
+
+.about-text h2 {
+    font-size: 32px;
+}
+
+.about-text p {
+    font-size: 15px;
+}
+
+.about-highlights {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+.highlight-box {
+    min-width: 150px;
+}
+
+.about-skills ul {
+    justify-content: center;
+}
+
+}
+
+@media screen and (max-width: 480px) {
+.about-img img {
+width: 150px;
+height: 150px;
+}
+
+.about-text h2 {
+    font-size: 28px;
+}
+
+.about-text p {
+    font-size: 14px;
+}
+
+.highlight-box h3 {
+    font-size: 22px;
+}
+
+.highlight-box p {
+    font-size: 13px;
+}
+
+.about-skills h3 {
+    font-size: 20px;
+}
+
+.about-skills ul li {
+    padding: 6px 10px;
+    font-size: 13px;
+}
+
+}
